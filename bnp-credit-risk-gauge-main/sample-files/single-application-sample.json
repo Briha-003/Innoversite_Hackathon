@@ -1,0 +1,15 @@
+{
+  "type": "single",
+  "companyName": "TechStart Solutions Pte Ltd",
+  "industry": "Technology",
+  "country": "Singapore",
+  "email": "contact@techstart.com.sg",
+  "description": "AI-powered fintech startup specializing in digital payment solutions for Southeast Asian markets. Founded in 2022 with strong growth trajectory and established partnerships with major banks.",
+  "loanAmount": 500000,
+  "documents": [
+    "financial-statements-2023.pdf",
+    "business-plan.pdf",
+    "bank-statements.xlsx",
+    "incorporation-certificate.pdf"
+  ]
+}

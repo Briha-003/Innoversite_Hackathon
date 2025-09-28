@@ -1,0 +1,53 @@
+{
+  "type": "bulk",
+  "applications": [
+    {
+      "companyName": "GreenEnergy Solutions Sdn Bhd",
+      "industry": "Energy",
+      "country": "Malaysia",
+      "email": "info@greenenergy.my",
+      "description": "Renewable energy company focusing on solar panel installations for commercial properties across Malaysia.",
+      "loanAmount": 750000
+    },
+    {
+      "companyName": "HealthTech Innovations Ltd",
+      "industry": "Healthcare",
+      "country": "Singapore",
+      "email": "admin@healthtech.sg",
+      "description": "Medical device manufacturer specializing in diagnostic equipment for hospitals and clinics.",
+      "loanAmount": 1200000
+    },
+    {
+      "companyName": "Maritime Logistics Co",
+      "industry": "Industrials",
+      "country": "Indonesia",
+      "email": "operations@maritime.id",
+      "description": "Shipping and logistics company providing cargo services between Indonesian ports and international destinations.",
+      "loanAmount": 2000000
+    },
+    {
+      "companyName": "Digital Banking Solutions",
+      "industry": "Finance",
+      "country": "Thailand",
+      "email": "contact@digitalbank.th",
+      "description": "Fintech company developing mobile banking applications and digital payment platforms for rural communities.",
+      "loanAmount": 800000
+    },
+    {
+      "companyName": "Consumer Goods Manufacturing",
+      "industry": "Consumer",
+      "country": "Philippines",
+      "email": "sales@consumergoods.ph",
+      "description": "FMCG manufacturer producing household cleaning products and personal care items for the Philippine market.",
+      "loanAmount": 600000
+    },
+    {
+      "companyName": "AgriTech Vietnam JSC",
+      "industry": "Technology",
+      "country": "Vietnam",
+      "email": "info@agritech.vn",
+      "description": "Agricultural technology company developing IoT solutions for smart farming and crop monitoring systems.",
+      "loanAmount": 450000
+    }
+  ]
+}
